@@ -1,0 +1,17 @@
+# Root
+node_modules
+.env
+tmp
+dist
+build
+
+# Backend
+backend-shnoor/node_modules
+backend-shnoor/.env
+backend-shnoor/tmp
+
+# Frontend
+frontend-shnoor/node_modules
+frontend-shnoor/.env
+frontend-shnoor/dist
+frontend-shnoor/build
